@@ -1,0 +1,2 @@
+C:/Users/missi/Downloads/object_detection/object_detection/object_detection/android/app/.cxx/RelWithDebInfo/t123y5i2/x86/CMakeFiles/edit_cache.dir
+C:/Users/missi/Downloads/object_detection/object_detection/object_detection/android/app/.cxx/RelWithDebInfo/t123y5i2/x86/CMakeFiles/rebuild_cache.dir

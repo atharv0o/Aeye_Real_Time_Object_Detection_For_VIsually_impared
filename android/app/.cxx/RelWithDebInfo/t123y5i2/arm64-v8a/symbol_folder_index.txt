@@ -1,0 +1,1 @@
+C:\Users\missi\Downloads\object_detection\object_detection\object_detection\build\app\intermediates\cxx\RelWithDebInfo\t123y5i2\obj\arm64-v8a
